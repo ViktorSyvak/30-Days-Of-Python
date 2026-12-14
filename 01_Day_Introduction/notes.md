@@ -2,7 +2,7 @@
 Date: 14 December 2026
 Author: Viktor Syvak
 
-## What is Python?
+What is Python?
 Python is a high-level, general-purpose programming language. It's designed to be easy to read, write and understand.
 
 Python can be used in different areas of technology, including:
