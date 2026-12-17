@@ -92,3 +92,21 @@ print(type(salary_string))
 # Integer to Boolean
 print(bool(1))
 print(bool(0))
+
+
+# User Input
+
+first_name = input("Enter your first name: ")
+last_name = input("Enter your last name: ")
+
+print("Welcome,", first_name, last_name, "!")
+
+
+# User Input and Type Conversion
+age = int(input("Enter your age: "))
+
+if age > 100 or age < 0:
+    print("Invalid age entered. Please enter an age between 0 and 100.")
+else:
+    print("You are", age, "years old.")
+    print("Your age next year:", age + 1)
