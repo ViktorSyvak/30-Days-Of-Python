@@ -155,6 +155,10 @@ print("Converted String:", number_string)
 print("Data Type:", type(number_string))
 
 # Integer to Boolean 
+print("Converted Boolean (1):", bool(1))
+print("Data Type:", type(bool(1)))
+print("Converted Boolean (0):", bool(0))
+print("Data Type:", type(bool(0)))
 
 
 
